@@ -4,7 +4,7 @@
 >
 > [Selected projects](https://github.com/BadrEss01/BadrEss01#selected-projects) · [Coursework](https://github.com/BadrEss01/BadrEss01/blob/main/COURSEWORK.md)
 
-Implementations and experiments from computer-vision coursework. The repository currently covers image manipulation, linear algebra, convolution and template matching, edge detection, Canny processing Hough-transform voting, image augmentation, and a CNN classification study.
+Implementations and experiments from computer-vision coursework. The repository currently covers image manipulation, linear algebra, convolution and template matching, edge detection, Canny processing, Hough-transform voting, image augmentation, and a CNN classification study.
 
 ## Choose what to explore
 
@@ -48,4 +48,4 @@ This is coursework, not a claim of professional deployment. The implementations 
 
 ## Related robotics project
 
-[Wind-blade inspection overview](https://github.com/BadrEss01/BadrEss01/tree/main/projects/wind-blade-inspection) explains the cooperative thesis and distinguishes the new image-only baseline from the historical robot prototype.
+[Wind-blade inspection](https://github.com/BadrEss01/wind-blade-inspection) documents the cooperative research, hardware prototype and separate software extensions. The [December 2026 industrial-image benchmark](https://github.com/BadrEss01/wind-blade-inspection/tree/main/benchmarks/kolektor) compares classical and learned approaches using real industrial images; it is not turbine field validation.
